@@ -1,0 +1,97 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+
+.navbar {
+  background-color: #ffffff;
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.navbar li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #1c55cf;
+}
+
+
+.name {
+  text-align: center;
+  padding: 40px 20px 10px;
+  background-color: #333;
+  color:#ddd
+}
+
+
+.foto-perfil {
+  display: block;
+  margin: 20px auto;
+  width: 150px;
+  border-radius: 50%;
+}
+
+
+#descripcion{
+  max-width: 750px;      
+  margin: 60px auto;     
+  padding: 30px;
+  line-height: 1.7;
+  background: #360606;
+  border-radius: 10px;
+  color: #ddd;
+}
+
+#proyectos{
+  max-width: 750px;      
+  margin: 60px auto;     
+  padding: 30px;
+  line-height: 1.7;
+  background: #361c06;
+  border-radius: 10px;
+  color: #ddd;
+  text-align: center;
+}
+
+.btn-github {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #24292e;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn-github:hover {
+    background-color: #444;
+}
+
+#contacto{
+  max-width: 750px;      
+  margin: 60px auto;     
+  padding: 30px;
+  line-height: 1.7;
+  background: #04352a;
+  border-radius: 10px;
+  color: #ddd;
+}
